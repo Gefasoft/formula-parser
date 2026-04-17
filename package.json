@@ -8,10 +8,10 @@
   "jsdelivr": "dist/formula-parser.min.js",
   "unpkg": "dist/formula-parser.min.js",
   "exports": {
-    ".": {
-      "import": "./index.mjs",
-      "require": "./index.js"
-    }
+    ".": { "import": "./index.mjs", "require": "./index.js" },
+    "./dist/formula-parser": "./dist/formula-parser.js",
+    "./dist/formula-parser.min": "./dist/formula-parser.min.js",
+    "./package.json": "./package.json"
   },
   "scripts": {
     "clean": "rimraf tmp coverage",
